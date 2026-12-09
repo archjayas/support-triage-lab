@@ -12,6 +12,7 @@ nav:
   - Glossary: glossary.md
   - Get started: get-started.md
   - Labs: labs.md
+  - Sample tickets: sample-tickets.md
   - How-tos:
       - Configure your environment: how-tos/configure-environment.md
       - Validate the sample data: how-tos/validate-data.md

@@ -52,4 +52,4 @@ For a live workshop, see [`TEACHING_NOTES.md`](TEACHING_NOTES.md). To report con
 
 ## License and sample data
 
-Nimbus Notes and all sample tickets are fictional. The project is released under the [MIT License](LICENSE).
+Nimbus Notes is a hypothetical note-taking app used as the lab's sample product. Its help articles and all sample tickets are invented for practice. The project is released under the [MIT License](LICENSE).

@@ -1,6 +1,6 @@
 # Project overview
 
-Support Triage Lab is a hands-on project for developers learning to build and evaluate an AI support-ticket assistant with the OpenAI Responses API. A **support ticket** is a help request from someone using a product. The examples use Nimbus Notes, a fictional note-taking app, so all product details and customer messages are safe, consistent practice data.
+Support Triage Lab is a hands-on project for developers learning to build and evaluate an AI support-ticket assistant with the OpenAI Responses API. A **support ticket** is a help request from someone using a product. The examples use **Nimbus Notes**, a hypothetical note-taking app. It does not exist. Its users write and edit notes on several devices, sync them to an account, share them, export them, and manage a Plus subscription. In this lab, Nimbus Notes is the sample product: its help articles, support tickets, and expected labels are invented, so you can practice on realistic data without using a real company's product or customers.
 
 > **New to the project?** Start with [Get started](get-started.md) for requirements, installation, API setup, and your first commands.
 
@@ -31,7 +31,7 @@ There are two ways to work through the project:
 | `app/` | Completed reference implementation for classification, answer drafting, the review gate, keyword baseline, and saved vector-store state. |
 | `starter/` | Learner copies with TODO markers and hints. |
 | `labs/` | Five step-by-step lessons from setup through evaluation. |
-| `data/kb/` | Nine short fictional Nimbus Notes help articles used by File Search. |
+| `data/kb/` | Nine short help articles for the hypothetical Nimbus Notes app, used by File Search. |
 | `data/tickets.json` | Twenty synthetic support tickets, including unsupported and urgent examples. |
 | `data/golden.json` | Expected category, priority, and human-review labels used for scoring. |
 | `scripts/` | Setup doctor, knowledge-base upload, evaluation, and checkpoint commands. |

@@ -11,7 +11,7 @@
 
 # Introduction
 
-Support Triage Lab is a 90-minute lab for developers comfortable with Python who want to learn how to classify support tickets, draft answers from help articles, route uncertain replies to a person, and evaluate the results. Nimbus Notes, the example product, is fictional.
+Support Triage Lab is a 90-minute lab for developers comfortable with Python who want to learn how to classify support tickets, draft answers from help articles, route uncertain replies to a person, and evaluate the results. Nimbus Notes, the example product, is a hypothetical note-taking app that exists only in this lab.
 
 ## New to building AI assistants?
 

@@ -42,6 +42,9 @@ An AI system that reads input and generates a response. Support Triage Lab uses 
 
 ## Assistant and support terms
 
+**Nimbus Notes**  
+A hypothetical note-taking app used as the sample product in this lab. It does not exist. Its help articles, tickets, and labels are invented for practice.
+
 **Support ticket**  
 A message from someone using a product who is stuck and asks the support team for help.
 

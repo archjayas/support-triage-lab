@@ -13,7 +13,7 @@ Use this plan to teach the lab as a 90-minute session. Learners should have Pyth
 
 | Time | Module | Instructor focus and learner activity |
 | --- | --- | --- |
-| 0–10 min | Setup | Explain what support tickets are and introduce the fictional Nimbus Notes product. Learners run `make doctor` and `make check-01`. |
+| 0–10 min | Setup | Explain what support tickets are and introduce Nimbus Notes, a hypothetical sample app. Learners run `make doctor` and `make check-01`. |
 | 10–30 min | Classify | Walk through the Pydantic schema and `responses.parse`. Learners complete the starter classifier, run `make check-02`, and inspect one live result. |
 | 30–55 min | Answer | Explain vector-store setup, File Search, and source citations. Learners inspect KB articles, run `make kb`, and try an answerable and unsupported ticket. |
 | 55–70 min | Human gate | Discuss why an answer with no source or low confidence needs review. Learners complete the gate and test approve, edit, and reject paths. |
