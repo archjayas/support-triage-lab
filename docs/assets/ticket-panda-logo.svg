@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" role="img" aria-labelledby="title desc">
+  <title id="title">Support Triage Lab</title>
+  <desc id="desc">A cute panda holding a ticket labeled ticket.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1ce"/>
+      <stop offset="1" stop-color="#dfd3ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="108" height="108" rx="30" fill="url(#bg)"/>
+  <path d="m17 39 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#ffc43d"/>
+  <path d="m95 39 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#ffc43d"/>
+
+  <!-- Ears sit evenly behind the panda's round face. -->
+  <circle cx="34" cy="30" r="15" fill="#202d3a"/>
+  <circle cx="78" cy="30" r="15" fill="#202d3a"/>
+  <circle cx="34" cy="30" r="7" fill="#ffb5c3"/>
+  <circle cx="78" cy="30" r="7" fill="#ffb5c3"/>
+
+  <!-- Face and matching eye patches. -->
+  <ellipse cx="56" cy="49" rx="36" ry="32" fill="#fff" stroke="#202d3a" stroke-width="3.5"/>
+  <ellipse cx="42" cy="47" rx="9" ry="12" transform="rotate(22 42 47)" fill="#202d3a"/>
+  <ellipse cx="70" cy="47" rx="9" ry="12" transform="rotate(-22 70 47)" fill="#202d3a"/>
+  <circle cx="44" cy="46" r="2.5" fill="#fff"/>
+  <circle cx="68" cy="46" r="2.5" fill="#fff"/>
+  <ellipse cx="34" cy="57" rx="5" ry="3" fill="#ffb5c3"/>
+  <ellipse cx="78" cy="57" rx="5" ry="3" fill="#ffb5c3"/>
+  <ellipse cx="56" cy="57" rx="4" ry="3" fill="#202d3a"/>
+  <path d="M51 62q5 6 10 0" fill="none" stroke="#202d3a" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Ticket card in front, with a centered label and check. -->
+  <path d="M31 68h50v8a5 5 0 0 0 0 10v13H31V86a5 5 0 0 0 0-10Z" fill="#fff" stroke="#244567" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="56" y="80" text-anchor="middle" font-family="ui-rounded, system-ui, sans-serif" font-size="8" font-weight="800" letter-spacing=".7" fill="#244567">TICKET</text>
+  <path d="m50 88 4 4 8-8" fill="none" stroke="#159778" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

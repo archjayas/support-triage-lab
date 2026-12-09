@@ -1,0 +1,36 @@
+site_name: Support Triage Lab
+site_description: A hands-on lab for building a support-ticket triage assistant with the OpenAI Responses API.
+site_url: https://archjayas.github.io/support-triage-lab/
+repo_name: archjayas/support-triage-lab
+repo_url: https://github.com/archjayas/support-triage-lab
+edit_uri: edit/main/docs/
+docs_dir: docs
+
+nav:
+  - Home: index.md
+  - Overview: overview.md
+  - Glossary: glossary.md
+  - Get started: get-started.md
+  - Labs: labs.md
+  - How-tos:
+      - Configure your environment: how-tos/configure-environment.md
+      - Validate the sample data: how-tos/validate-data.md
+      - Draft an answer from the help center: how-tos/answer-from-kb.md
+      - Evaluate triage against the baseline: how-tos/evaluate-triage.md
+  - Troubleshooting: troubleshooting.md
+  - Release notes: release-notes.md
+  - Friction log: https://github.com/archjayas/support-triage-lab/blob/main/FRICTION_LOG.md
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: teal
+      accent: cyan
+
+extra_css:
+  - stylesheets/extra.css
