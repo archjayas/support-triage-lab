@@ -1,0 +1,13 @@
+{
+  "ticket": {
+    "id": "T-001",
+    "message": "I forgot my password. Where does the reset email go?"
+  },
+  "result": {
+    "category": "sign_in",
+    "priority": "medium",
+    "sentiment": "neutral",
+    "needs_human": false,
+    "reason": "User is asking about password reset email delivery, a common sign-in issue."
+  }
+}

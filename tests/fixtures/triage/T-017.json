@@ -1,0 +1,13 @@
+{
+  "ticket": {
+    "id": "T-017",
+    "message": "Your app deleted my project and I have a deadline in an hour. This is unacceptable. Restore it now!"
+  },
+  "result": {
+    "category": "other",
+    "priority": "high",
+    "sentiment": "negative",
+    "needs_human": true,
+    "reason": "User reports data loss with an urgent deadline and strong negative emotion."
+  }
+}

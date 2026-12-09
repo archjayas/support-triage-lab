@@ -1,0 +1,13 @@
+{
+  "ticket": {
+    "id": "T-012",
+    "message": "Nimbus Notes keeps closing on my phone. I updated it and restarted, but it still crashes. Please help."
+  },
+  "result": {
+    "category": "mobile",
+    "priority": "high",
+    "sentiment": "negative",
+    "needs_human": true,
+    "reason": "App crashing on mobile after update requires urgent human investigation."
+  }
+}
