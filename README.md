@@ -22,7 +22,7 @@ Build an assistant that classifies support tickets, drafts grounded answers from
    make doctor
    ```
 
-See the [Codespaces setup guide](https://archjayas.github.io/support-triage-lab/get-started/).
+See the [Codespaces setup guide](https://archjayas.github.io/support-triage-lab/get-started/#use-github-codespaces).
 
 ### Your own machine
 
