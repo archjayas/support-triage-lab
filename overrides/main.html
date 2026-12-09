@@ -1,17 +1,13 @@
 {% extends "base.html" %}
 
-{# Quick-access links shown at the top of the content column, beside the full sidebar. #}
+{# Quick-access buttons shown at the top of the content column, beside the full sidebar. #}
 {% block content %}
 <nav class="quick-links" aria-label="Quick links">
-  <a href="{{ base_url }}/">Home</a>
-  <a href="{{ base_url }}/overview/">Overview</a>
-  <a href="{{ base_url }}/get-started/">Get started</a>
-  <a href="{{ base_url }}/labs/">Labs</a>
-  <a href="{{ base_url }}/glossary/">Glossary</a>
-  <a href="{{ base_url }}/how-tos/configure-environment/">How-tos</a>
-  <a href="{{ base_url }}/troubleshooting/">Troubleshooting</a>
-  <a href="{{ base_url }}/release-notes/">Release notes</a>
-  <a href="{{ config.repo_url }}">GitHub repo</a>
+  <a class="quick-pill" href="{{ base_url }}/overview/">Overview</a>
+  <a class="quick-pill" href="{{ base_url }}/get-started/">Get started</a>
+  <a class="quick-pill" href="{{ base_url }}/labs/">Labs</a>
+  <a class="quick-pill" href="{{ base_url }}/troubleshooting/">Troubleshooting</a>
+  <a class="quick-pill" href="{{ config.repo_url }}">GitHub repo</a>
 </nav>
 {{ super() }}
 {% endblock %}
