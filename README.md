@@ -6,6 +6,8 @@
 
 Build an assistant that classifies support tickets, drafts grounded answers from a help center, and routes uncertain cases to a person. Then compare it with a simple keyword baseline.
 
+**Documentation site:** [archjayas.github.io/support-triage-lab](https://archjayas.github.io/support-triage-lab/)
+
 | Time | Level | Requirements | Cost |
 | --- | --- | --- | --- |
 | About 90 minutes | Intermediate | Python 3.11+, Git, terminal, OpenAI API key and available model for live steps | A few cents for live API steps; tests and checkpoints run offline for free |
