@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "support-triage-lab"
+version = "0.1.0"
+description = "A hands-on lab for building an AI support ticket triage assistant"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.68.0",
+  "pydantic>=2.0",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+docs = ["mkdocs-material>=9.5"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: requires an API key and makes a live API request"]
+
+[tool.setuptools.packages.find]
+include = ["app*", "scripts*"]
