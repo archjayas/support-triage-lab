@@ -13,6 +13,7 @@ nav:
   - Get started: get-started.md
   - Labs: labs.md
   - Sample tickets: sample-tickets.md
+  - Sample runs: sample-runs.md
   - How-tos:
       - Configure your environment: how-tos/configure-environment.md
       - Validate the sample data: how-tos/validate-data.md

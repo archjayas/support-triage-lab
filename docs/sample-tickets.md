@@ -31,28 +31,6 @@ Use the **#** column with the CLI commands. For example, `python -m app.answer -
 
 **In help center** means the Nimbus Notes help articles contain enough information to answer the ticket. Tickets marked **no** should go to a person.
 
-## Example output from a live run
+## Example runs
 
-This is one run of `python -m app.answer --ticket 3` on the sample ticket "My laptop notes are not showing on my tablet even though I edited them this morning." Model output changes between runs, so your result may differ in wording and labels.
-
-```text
-Ticket T-003 · sync · high
-Confidence: high
-Sources: sync.md, offline-mode.md
-
-Draft reply:
-
-Hello,
-
-If your edited notes on your laptop are not showing on your tablet, please ensure both devices are online and the Nimbus Notes app is open to allow syncing. Keep the app open briefly after editing to let changes upload. Also, verify that you are signed in with the same account on both devices. If some notes remain pending sync, try restarting the app while connected to Wi-Fi.
-
-Avoid editing the same note simultaneously on multiple offline devices, as this can cause syncing conflicts. Leaving the app open online until all pending changes finish syncing helps keep your notes up-to-date across devices.
-
-If you continue to experience issues after these steps, please let us know your device types and app versions so we can assist further.
-
-References: sync.md, offline-mode.md
-
-Human review required: triage requested human review
-```
-
-This run's triage marked the ticket for human review and gave it high priority. The golden labels for T-003 are medium priority and no human review, so this run differs from the expected labels. The draft itself cites the right help articles.
+For the output these tickets produce when you run the commands, see [Sample runs](sample-runs.md).
