@@ -1,0 +1,17 @@
+{
+  "ticket": {
+    "id": "T-001",
+    "message": "I forgot my password. Where does the reset email go?"
+  },
+  "triage": {
+    "category": "sign_in",
+    "priority": "low",
+    "sentiment": "neutral",
+    "needs_human": false,
+    "reason": "The customer needs help resetting their password."
+  },
+  "response": {
+    "output_text": "Choose Forgot password on the sign-in screen and use the reset link sent to your account email. The link expires after 30 minutes, so request a new one if it has expired. Check your spam folder if it does not arrive.",
+    "cited_files": ["sign-in.md"]
+  }
+}

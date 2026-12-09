@@ -1,0 +1,17 @@
+{
+  "ticket": {
+    "id": "T-020",
+    "message": "Do you support signing in with a hardware security key, and how do I enroll one?"
+  },
+  "triage": {
+    "category": "other",
+    "priority": "low",
+    "sentiment": "neutral",
+    "needs_human": true,
+    "reason": "The help center does not explain hardware security key support."
+  },
+  "response": {
+    "output_text": "I could not find information about hardware security keys in the Nimbus Notes help articles, so I do not want to guess. A support specialist can confirm whether this sign-in method is available.",
+    "cited_files": []
+  }
+}
