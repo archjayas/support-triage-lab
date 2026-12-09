@@ -27,6 +27,7 @@
 - **Codex did:** Added a project landing page based on the requested outline and marked planned modules and commands as not yet implemented.
 - **I corrected:** n/a
 - **Unsure about:** GitHub username and published repository URL are placeholders.
+- **Update:** Resolved. The README and docs now use the published repository URL, and the repository is public.
 
 - **Task:** Add publishable project documentation
 - **Codex did:** Added a MkDocs site with overview, getting started, how-to guides, troubleshooting, release notes, a branded landing page, and an SVG logo. Used the repository's configured GitHub remote for links.
@@ -42,6 +43,7 @@
 - **Codex did:** Switched the site to Material for MkDocs with horizontal top tabs and a repository link, and organized the landing page into beginner and experienced-builder sections with focused cards.
 - **I corrected:** n/a
 - **Unsure about:** The app implementation is not present yet, so advanced-user links focus on the available data and setup checks.
+- **Update:** Resolved. The app, starter, labs, and checkpoints are now implemented.
 
 - **Task:** Add local site preview instructions and README link
 - **Codex did:** Documented how to install the optional docs tools and run `mkdocs serve`; added a landing-page button to the rendered repository README.
@@ -130,6 +132,7 @@
 
 - **Task:** Implement ticket triage with structured outputs
 - **Codex did:** Added category, priority, and sentiment enums; a Pydantic `TriageResult`; `responses.parse` classification; a ticket-number CLI; and offline tests using three live-recorded fixtures (T-001, T-012, T-017). Updated the README and docs with the new command.
+- **Update:** The triage fixtures are not confirmed as live recordings. They may be hand-written, so re-record them with `LIVE=1` before relying on them.
 - **I corrected:** n/a
 - **Unsure about:** The recorded results are examples from one live model run; later model versions may classify borderline cases differently.
 
@@ -152,11 +155,13 @@
 - **Codex did:** Added idempotent `make kb` setup with saved vector-store state, File Search answer drafting with citation extraction, confidence based on citations, gate routing, and an interactive approve/edit/reject path. Added offline recorded-response fixtures and mocked setup tests, then updated the README and docs.
 - **I corrected:** n/a
 - **Unsure about:** The live KB upload and answer CLI were not run; `make kb` would create a remote vector store. API shapes were checked against the current File Search and Responses references.
+- **Update:** `make kb` has since run once on the author's account. The answer CLI was run for tickets 3 and 17. Ticket 17 gave a high-confidence draft even though the help center had no answer, and the gate sent it to review only because triage flagged it. The answer fixtures for T-001 and T-020 are hand-written, not recorded.
 
 - **Task:** Document the new Python modules and update project documentation
 - **Codex did:** Added explanatory docstrings and comments for vector-store state, File Search answer drafting, citation extraction, the review gate, and KB setup. Updated the README and site pages to describe the implemented answer workflow, current test coverage, Codespaces setup, and the help-center how-to.
 - **I corrected:** None.
 - **Unsure about:** CI, evaluation, and learner checkpoints remain planned, as noted in the README.
+- **Update:** CI, evaluation, and the checkpoints are now implemented, and CI passes on `main`. The learner pass has not been done yet.
 
 - **Task:** Evaluate assistant triage against a keyword baseline
 - **Codex did:** Added the keyword classifier, golden-set scoring runner, per-ticket cache keyed by model and instructions, `make eval`, and offline scoring tests. The live 20-ticket run produced baseline/assistant scores of category accuracy **85%/95%**, priority accuracy **40%/55%**, and needs-human recall **60%/80%**. The assistant beat the baseline on all three measures, so no instruction change was needed. Updated the README and site documentation with the command, cache behavior, metrics, and results.
@@ -192,6 +197,7 @@
 - **Codex did:** Audited for stale planned-work language, corrected Codespaces status, linked the five lessons in the README, documented starter/reference checkpoint usage and the source-check versus behavioral-test distinction, and refreshed the site overview, landing, getting-started, troubleshooting, and release notes.
 - **I corrected:** None.
 - **Unsure about:** Codespaces configuration and instructor workshop notes remain planned.
+- **Update:** The Codespaces configuration now exists. It has not been tested by a learner in a fresh Codespace.
 
 - **Task:** Explain checkpoint and lab terminology in the glossary
 - **Codex did:** Added plain-language definitions for lab modules, starter code, reference implementation, TODOs, checkpoints, source checks, behavioral tests, fixtures, CLI, environment variables, API keys, and models.
