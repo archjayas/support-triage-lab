@@ -50,6 +50,16 @@ Visit the **[Support Triage Lab documentation site](https://archjayas.github.io/
 
 For a live workshop, see [`TEACHING_NOTES.md`](TEACHING_NOTES.md). To report confusion or a blocker, check the [friction log](FRICTION_LOG.md) or [open an issue](https://github.com/archjayas/support-triage-lab/issues). Remove API keys from logs and screenshots before sharing them.
 
+## Authorship
+
+This project was written with AI coding assistants under the author's direction.
+
+- **OpenAI Codex** wrote most of the code, tests, documentation, lab lessons, and starter files. It worked from `AGENTS.md` (the project rules) and `CODEX_TASKS.md` (the task prompts).
+- **Claude Code** (Claude Haiku 5.5) helped with planning, repository setup, git commits and history, some documentation edits, and reviewing Codex's output.
+- **The author (archjayas)** chose the goal and structure, wrote the rules in `AGENTS.md`, decided on the name, license, and scope, ran the commands, and approved each commit.
+
+Each change was checked with `make test`, a strict docs build, and the checkpoint commands before it was committed. Live API output was recorded on the author's machine and checked against the data. [CODEX_LOG.md](CODEX_LOG.md) records the Codex tasks and the known gaps found in review.
+
 ## License and sample data
 
 Nimbus Notes is a hypothetical note-taking app used as the lab's sample product. Its help articles and all sample tickets are invented for practice. The project is released under the [MIT License](LICENSE).

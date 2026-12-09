@@ -1,4 +1,28 @@
 
+## Authorship and review
+
+**Who wrote what**
+
+- **OpenAI Codex** wrote most of the code, tests, documentation, lab lessons, and starter files. It worked from `AGENTS.md` and `CODEX_TASKS.md`. The task entries below record its work.
+- **Claude Code** (Claude Haiku 5.5) helped with planning, repository setup, git commits and history, some documentation edits, and reviewing Codex's output. Its commit messages include a Co-Authored-By line for Claude.
+- **The author (archjayas)** chose the goal and structure, wrote the rules in `AGENTS.md`, decided on the name, license, and scope, ran the commands, and approved each commit.
+
+**How it was reviewed**
+
+- Each change was checked with `make test`, a strict docs build, and the checkpoint commands before it was committed.
+- Live API output (doctor, classify, answer, and eval) was run on the author's machine. The docs quote that output and say it can change.
+- Ticket labels were compared with the golden set, and cited sources were checked against the help articles.
+
+**Known gaps found in review (not fixed)**
+
+- The review gate uses citations as its confidence signal. For ticket 17, the draft admitted the help center had no answer but still reported high confidence. The gate sent it to review only because triage flagged it.
+- The triage fixtures for T-001, T-012, and T-017 have not been confirmed as live recordings. The answer fixtures for T-001 and T-020 are hand-written.
+- Live triage disagrees with the golden labels on some tickets. For ticket 3, the review flag differs, and the priority changed between runs.
+- The keyword baseline was hand-built while reviewing the same dataset, so the comparison is illustrative.
+- The learner pass in a fresh Codespace has not been done.
+
+---
+
 - **Task:** Add project README
 - **Codex did:** Added a project landing page based on the requested outline and marked planned modules and commands as not yet implemented.
 - **I corrected:** n/a
