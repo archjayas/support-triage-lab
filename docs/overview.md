@@ -20,6 +20,7 @@ The implementation is intentionally small and readable. It demonstrates structur
 There are two ways to work through the project:
 
 - **Complete the lab:** Follow the five lessons in the [Labs guide](labs/index.md), edit the TODOs in `starter/`, and run `make check-01` through `make check-05`. The checkpoints run offline and give hints for unfinished work.
+- **See the data and output:** Browse the [Sample tickets](sample-tickets.md) page for the 20 tickets and their expected labels, and the [Sample runs](sample-runs.md) page for what each command prints.
 - **Explore the finished app:** Read the corresponding modules in `app/`, run the offline suite with `make test`, and use the live commands described in [Get started](get-started.md). Commands that use the API need `OPENAI_API_KEY` and `OPENAI_MODEL` and may incur usage costs.
 
 `make test` uses saved responses and fake clients, so it runs without an API key. GitHub Actions runs that same offline suite on pushes and pull requests. `make eval`, classification, `make doctor`, KB upload, and answer drafting can make live API requests.

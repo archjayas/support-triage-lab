@@ -28,6 +28,14 @@ Support Triage Lab is a 90-minute lab for developers comfortable with Python who
     <strong>Understand the project</strong><br>
     See what the assistant does and how the repository is organized.
   </a>
+  <a href="sample-tickets/">
+    <strong>See the sample tickets</strong><br>
+    Read all 20 tickets with their expected labels.
+  </a>
+  <a href="sample-runs/">
+    <strong>See sample runs</strong><br>
+    Compare real command output with what to expect.
+  </a>
   <a href="glossary/">
     <strong>Browse the glossary</strong><br>
     Find plain-language definitions for support and developer terms.
@@ -57,9 +65,9 @@ Support Triage Lab is a 90-minute lab for developers comfortable with Python who
     <strong>Compare triage results</strong><br>
     Score the assistant against the keyword baseline and golden labels.
   </a>
-  <a href="https://github.com/archjayas/support-triage-lab/blob/main/FRICTION_LOG.md">
-    <strong>View the friction log</strong><br>
-    Read known setup issues and the project's developer references.
+  <a href="sample-runs/">
+    <strong>See sample runs</strong><br>
+    Compare real command output with what to expect.
   </a>
 </div>
 

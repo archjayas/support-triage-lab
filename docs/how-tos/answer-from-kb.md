@@ -20,7 +20,7 @@ With your virtual environment active and `.env` configured, run:
 python -m app.answer --ticket 3
 ```
 
-The number selects a ticket by its 1-based position in `data/tickets.json`. The command first classifies it, then uses File Search to draft a concise reply. It prints the ticket's category and priority, the draft, the cited filenames, and the confidence.
+The number selects a ticket by its 1-based position in `data/tickets.json`. The [Sample tickets](../sample-tickets.md) page lists all 20 tickets, and the [Sample runs](../sample-runs.md) page shows the output for tickets 3 and 17. The command first classifies it, then uses File Search to draft a concise reply. It prints the ticket's category and priority, the draft, the cited filenames, and the confidence.
 
 ## 3. Follow the human-review gate
 

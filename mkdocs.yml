@@ -8,8 +8,10 @@ docs_dir: docs
 
 nav:
   - Home: index.md
-  - Overview: overview.md
-  - Glossary: glossary.md
+  - Overview:
+      - Project overview: overview.md
+      - Sample tickets: sample-tickets.md
+      - Sample runs: sample-runs.md
   - Get started: get-started.md
   - Labs:
       - Overview: labs/index.md
@@ -18,8 +20,7 @@ nav:
       - 03 Answer: labs/03-answer.md
       - 04 Human gate: labs/04-human-gate.md
       - 05 Evaluate: labs/05-evaluate.md
-  - Sample tickets: sample-tickets.md
-  - Sample runs: sample-runs.md
+  - Glossary: glossary.md
   - How-tos:
       - Configure your environment: how-tos/configure-environment.md
       - Validate the sample data: how-tos/validate-data.md
@@ -27,13 +28,15 @@ nav:
       - Evaluate triage against the baseline: how-tos/evaluate-triage.md
   - Troubleshooting: troubleshooting.md
   - Release notes: release-notes.md
-  - Friction log: https://github.com/archjayas/support-triage-lab/blob/main/FRICTION_LOG.md
 
 theme:
   name: material
+  custom_dir: overrides
   features:
-    - navigation.tabs
-    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
     - content.code.copy
   palette:
     - scheme: default

@@ -1,6 +1,6 @@
 # Evaluate triage against the baseline
 
-Support Triage Lab scores both an AI classifier and a keyword-only baseline against `data/golden.json`. The golden set contains the expected category, priority, and human-review decision for each sample ticket.
+Support Triage Lab scores both an AI classifier and a keyword-only baseline against `data/golden.json`. The golden set contains the expected category, priority, and human-review decision for each sample ticket. The ticket list is on the [Sample tickets](../sample-tickets.md) page, and the output of a recorded run is on the [Sample runs](../sample-runs.md) page.
 
 Run the evaluation from the repository root:
 

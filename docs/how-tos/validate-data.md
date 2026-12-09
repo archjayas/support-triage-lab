@@ -8,7 +8,7 @@ Run them from the repository root:
 make test
 ```
 
-To explore the fixtures, open `data/tickets.json`, `data/golden.json`, and the Markdown files in `data/kb/`. Tickets are synthetic. The `kb_answerable` field identifies whether the help center contains enough information to answer the request.
+To explore the fixtures, open `data/tickets.json`, `data/golden.json`, and the Markdown files in `data/kb/`. Tickets are synthetic. The `kb_answerable` field identifies whether the help center contains enough information to answer the request. The [Sample tickets](../sample-tickets.md) page lists all 20 tickets with their expected labels.
 
 The live fixture recorder is skipped by default. To run it, set `LIVE=1`:
 
