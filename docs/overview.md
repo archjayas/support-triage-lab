@@ -19,7 +19,7 @@ The implementation is intentionally small and readable. It demonstrates structur
 
 There are two ways to work through the project:
 
-- **Complete the lab:** Follow the five lessons in the [Labs guide](labs.md), edit the TODOs in `starter/`, and run `make check-01` through `make check-05`. The checkpoints run offline and give hints for unfinished work.
+- **Complete the lab:** Follow the five lessons in the [Labs guide](labs/index.md), edit the TODOs in `starter/`, and run `make check-01` through `make check-05`. The checkpoints run offline and give hints for unfinished work.
 - **Explore the finished app:** Read the corresponding modules in `app/`, run the offline suite with `make test`, and use the live commands described in [Get started](get-started.md). Commands that use the API need `OPENAI_API_KEY` and `OPENAI_MODEL` and may incur usage costs.
 
 `make test` uses saved responses and fake clients, so it runs without an API key. GitHub Actions runs that same offline suite on pushes and pull requests. `make eval`, classification, `make doctor`, KB upload, and answer drafting can make live API requests.
@@ -41,7 +41,7 @@ There are two ways to work through the project:
 | `.github/workflows/` | CI workflow that runs the offline test suite without secrets. |
 | `TEACHING_NOTES.md` | 90-minute workshop plan, common errors, and learner skills check. |
 
-The root `Makefile` provides the common setup, test, KB, evaluation, and checkpoint commands. See the [Labs guide](labs.md) for checkpoint behavior and [Get started](get-started.md) for the command walkthrough.
+The root `Makefile` provides the common setup, test, KB, evaluation, and checkpoint commands. See the [Labs guide](labs/index.md) for checkpoint behavior and [Get started](get-started.md) for the command walkthrough.
 
 ## Learning goals
 
@@ -54,4 +54,4 @@ By the end, learners should be able to:
 
 ## Continue
 
-Go to [Get started](get-started.md) to set up the environment and run the first check. For course sequence and timings, see [Labs](labs.md).
+Go to [Get started](get-started.md) to set up the environment and run the first check. For course sequence and timings, see [Labs](labs/index.md).

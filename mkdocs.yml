@@ -11,7 +11,13 @@ nav:
   - Overview: overview.md
   - Glossary: glossary.md
   - Get started: get-started.md
-  - Labs: labs.md
+  - Labs:
+      - Overview: labs/index.md
+      - 01 Setup: labs/01-setup.md
+      - 02 Classify: labs/02-classify.md
+      - 03 Answer: labs/03-answer.md
+      - 04 Human gate: labs/04-human-gate.md
+      - 05 Evaluate: labs/05-evaluate.md
   - Sample tickets: sample-tickets.md
   - Sample runs: sample-runs.md
   - How-tos:

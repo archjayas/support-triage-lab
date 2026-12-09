@@ -27,7 +27,7 @@ The setup target creates `.venv` and installs the project, pytest, and its runti
 
 ## Follow the lab lessons
 
-The [Labs guide](labs.md) links the five lessons from setup through evaluation. Edit the guided files in `starter/`; compare your work with the complete implementation in `app/`.
+The [Labs guide](labs/index.md) links the five lessons from setup through evaluation. Edit the guided files in `starter/`; compare your work with the complete implementation in `app/`.
 
 Run a module checkpoint as you work. For example:
 
