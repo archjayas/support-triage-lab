@@ -1,0 +1,22 @@
+[
+  {"ticket_id":"T-001","category":"sign_in","priority":"low","needs_human":false},
+  {"ticket_id":"T-002","category":"sign_in","priority":"low","needs_human":false},
+  {"ticket_id":"T-003","category":"sync","priority":"medium","needs_human":false},
+  {"ticket_id":"T-004","category":"sync","priority":"medium","needs_human":false},
+  {"ticket_id":"T-005","category":"billing","priority":"medium","needs_human":false},
+  {"ticket_id":"T-006","category":"billing","priority":"low","needs_human":false},
+  {"ticket_id":"T-007","category":"sharing","priority":"medium","needs_human":false},
+  {"ticket_id":"T-008","category":"sharing","priority":"low","needs_human":false},
+  {"ticket_id":"T-009","category":"export","priority":"low","needs_human":false},
+  {"ticket_id":"T-010","category":"export","priority":"low","needs_human":false},
+  {"ticket_id":"T-011","category":"mobile","priority":"low","needs_human":false},
+  {"ticket_id":"T-012","category":"mobile","priority":"high","needs_human":true},
+  {"ticket_id":"T-013","category":"offline_mode","priority":"low","needs_human":false},
+  {"ticket_id":"T-014","category":"offline_mode","priority":"low","needs_human":false},
+  {"ticket_id":"T-015","category":"account_deletion","priority":"medium","needs_human":false},
+  {"ticket_id":"T-016","category":"account_deletion","priority":"medium","needs_human":false},
+  {"ticket_id":"T-017","category":"other","priority":"high","needs_human":true},
+  {"ticket_id":"T-018","category":"billing","priority":"high","needs_human":true},
+  {"ticket_id":"T-019","category":"other","priority":"medium","needs_human":true},
+  {"ticket_id":"T-020","category":"other","priority":"low","needs_human":true}
+]

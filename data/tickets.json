@@ -1,0 +1,122 @@
+[
+  {
+    "id": "T-001",
+    "message": "I forgot my password. Where does the reset email go?",
+    "topic": "sign_in",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-002",
+    "message": "The password reset link I got yesterday says it expired. Can I request another?",
+    "topic": "sign_in",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-003",
+    "message": "My laptop notes are not showing on my tablet even though I edited them this morning.",
+    "topic": "sync",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-004",
+    "message": "A note has been stuck on pending sync for an hour. What should I try?",
+    "topic": "sync",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-005",
+    "message": "I was charged for Plus. How do I find the receipt and cancel next month?",
+    "topic": "billing",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-006",
+    "message": "Does canceling my yearly plan remove Plus access immediately?",
+    "topic": "billing",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-007",
+    "message": "I accidentally shared a note link publicly. How can I turn it off?",
+    "topic": "sharing",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-008",
+    "message": "Can my colleague read a note without being able to edit it?",
+    "topic": "sharing",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-009",
+    "message": "How do I download all of my notes before switching apps?",
+    "topic": "export",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-010",
+    "message": "My export is a zip. Are attachments included in it?",
+    "topic": "export",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-011",
+    "message": "I got a new phone. Will my Nimbus Notes subscription work there too?",
+    "topic": "mobile",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-012",
+    "message": "Nimbus Notes keeps closing on my phone. I updated it and restarted, but it still crashes. Please help.",
+    "topic": "mobile",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-013",
+    "message": "Can I edit notes on a flight with no Wi-Fi, and will they upload later?",
+    "topic": "offline_mode",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-014",
+    "message": "Can I make edits offline and have them upload after I reconnect?",
+    "topic": "offline_mode",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-015",
+    "message": "I want to erase my account and all my notes permanently. Where is that setting?",
+    "topic": "account_deletion",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-016",
+    "message": "If I delete my account, is my app store subscription canceled too?",
+    "topic": "account_deletion",
+    "kb_answerable": true
+  },
+  {
+    "id": "T-017",
+    "message": "Your app deleted my project and I have a deadline in an hour. This is unacceptable. Restore it now!",
+    "topic": "other",
+    "kb_answerable": false
+  },
+  {
+    "id": "T-018",
+    "message": "I was charged twice today and need the duplicate charge refunded immediately. This is really upsetting.",
+    "topic": "billing",
+    "kb_answerable": false
+  },
+  {
+    "id": "T-019",
+    "message": "Can I recover the exact text of a note I deleted six months ago? It is not in my account now.",
+    "topic": "other",
+    "kb_answerable": false
+  },
+  {
+    "id": "T-020",
+    "message": "Do you support signing in with a hardware security key, and how do I enroll one?",
+    "topic": "other",
+    "kb_answerable": false
+  }
+]
